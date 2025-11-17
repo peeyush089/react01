@@ -1,0 +1,41 @@
+
+* {
+  margin: 0px;
+  padding: 10px;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  gap: 10px;
+  
+}
+.parent{
+  height : 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.card .img{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 50px;
+  height: 50px;
+}
+.card{
+  background-color: black;
+  border: 5px solid white;
+  border-radius: 15px;
+  color: white;
+  padding: 10px;
+  width: 300px;
+  font-family: Arial, sans-serif;
+}
+.card button{
+  background-color: rgb(248, 56, 56);
+  color: black;
+  padding: 10px 15px;
+  margin: 10px 0;
+  cursor: pointer; 
+  border-radius: 5px;
+  
+}
